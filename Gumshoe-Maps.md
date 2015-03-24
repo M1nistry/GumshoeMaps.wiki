@@ -8,7 +8,10 @@ Latest build can be installed from - [here](http://ministry.happynuke.net/gumsho
 If you have any installation issues install the latest .NET framework from Microsoft - [link](http://www.microsoft.com/en-au/download/details.aspx?id=40779)
 
 **this is going to be rough.**
+
 **exp fetching doesn't work when in fullscreen!**
+
+**Feedback/crash dumps into this spreadsheet if you will!: [link](https://docs.google.com/spreadsheets/d/1oZ1t1d3-edYwXeT6bn73jsfTBaPEBfpYclmOVvRl-_Q/edit?usp=sharing)
 
 First run will download the OCR data, and you'll be greeted with an empty table. To view/change the hotkeys click Cog wheels up the top right.
 
