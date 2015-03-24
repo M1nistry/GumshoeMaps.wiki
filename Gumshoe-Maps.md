@@ -11,7 +11,7 @@ If you have any installation issues install the latest .NET framework from Micro
 
 **exp fetching doesn't work when in fullscreen!**
 
-**Feedback/crash dumps into this spreadsheet if you will!: [link](https://docs.google.com/spreadsheets/d/1oZ1t1d3-edYwXeT6bn73jsfTBaPEBfpYclmOVvRl-_Q/edit?usp=sharing)
+**Feedback/crash dumps into this spreadsheet if you will!: [link](https://docs.google.com/spreadsheets/d/1oZ1t1d3-edYwXeT6bn73jsfTBaPEBfpYclmOVvRl-_Q/edit?usp=sharing)**
 
 First run will download the OCR data, and you'll be greeted with an empty table. To view/change the hotkeys click Cog wheels up the top right.
 
